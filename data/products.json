@@ -1,0 +1,74 @@
+[  
+    {  
+        "name": "Smart Switch",  
+        "category": "Switches",  
+        "description": "A smart switch to control your lights remotely.",  
+        "price": "Placeholder for price"  
+    },  
+    {  
+        "name": "LED Bulb",  
+        "category": "Bulbs",  
+        "description": "Energy-efficient LED bulb with a long lifespan.",  
+        "price": "Placeholder for price"  
+    },  
+    {  
+        "name": "Electric Heater",  
+        "category": "Heaters",  
+        "description": "An electric heater to keep your space warm during winters.",  
+        "price": "Placeholder for price"  
+    },  
+    {  
+        "name": "Mosquito Bat",  
+        "category": "Mosquito Bats",  
+        "description": "Rechargeable mosquito bat for pest control.",  
+        "price": "Placeholder for price"  
+    },  
+    {  
+        "name": "Portable Speaker",  
+        "category": "Speakers",  
+        "description": "Wireless portable speaker with great sound quality.",  
+        "price": "Placeholder for price"  
+    },  
+    {  
+        "name": "Home Theater System",  
+        "category": "Home Theater",  
+        "description": "A complete home theater system for an immersive experience.",  
+        "price": "Placeholder for price"  
+    },  
+    {  
+        "name": "Ceiling Fan",  
+        "category": "Fans",  
+        "description": "Energy-efficient ceiling fan for cooling your room.",  
+        "price": "Placeholder for price"  
+    },  
+    {  
+        "name": "Remote Control",  
+        "category": "Remotes",  
+        "description": "Universal remote control for various devices.",  
+        "price": "Placeholder for price"  
+    },  
+    {  
+        "name": "FM Radio",  
+        "category": "FM Radios",  
+        "description": "Portable FM radio with good reception and sound quality.",  
+        "price": "Placeholder for price"  
+    },  
+    {  
+        "name": "Digital Clock",  
+        "category": "Clocks",  
+        "description": "A sleek digital clock with a clear display.",  
+        "price": "Placeholder for price"  
+    },  
+    {  
+        "name": "Mixer Grinder",  
+        "category": "Mixers",  
+        "description": "High-performance mixer grinder for your kitchen needs.",  
+        "price": "Placeholder for price"  
+    },  
+    {  
+        "name": "Storage Jar",  
+        "category": "Jars",  
+        "description": "Durable storage jar for your spices and ingredients.",  
+        "price": "Placeholder for price"  
+    }  
+]
